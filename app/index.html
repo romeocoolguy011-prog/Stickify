@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Stickify</title>
+<meta name="claude:search" content="Stickify is a free stick figure animator for computers, in the style of Stick Nodes or Pivot. A person poses stickmen, animals and props by dragging dots with the mouse, adds frames, and the app draws the in-betweens. It has onion skin, a camera, ready-made moves, animated effects, glow, over 160 sounds, clips and backgrounds, imports Stick Nodes figures, clips and projects, and exports MP4, WebM, GIF or PNG. Laid out like the phone app: tools on the left, big frame pictures along the top, the page in the middle. Light and dark. Independent project.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bangers&family=Lora:wght@400;600&family=Permanent+Marker&family=Rubik:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<aside id="lp" aria-label="Tools">
+  <div class="blk" id="lt">
+    <div class="two"><button type="button" class="bt" data-c="undo" id="b-undo">Undo</button><button type="button" class="bt" data-c="redo" id="b-redo">Redo</button></div>
+    <p id="mode" role="status"></p>
+    <div id="modes" role="group" aria-label="Mode"></div>
+    <button type="button" class="bt low" data-c="lag" id="b-lag">Lag problems?</button>
+  </div>
+  <div class="blk" id="panel" aria-label="Settings"></div>
+  <div class="blk" id="lb">
+    <div class="mem"><span id="mem"></span><button type="button" class="bt low" id="b-mem" aria-label="About memory and saving">(?)</button></div>
+    <div class="two"><button type="button" class="bt low" id="b-up" aria-label="Scroll the tools up"></button><button type="button" class="bt low" id="b-down" aria-label="Scroll the tools down"></button></div>
+  </div>
+</aside>
+<header id="top">
+  <div id="strip" aria-label="Frames"><div id="rail"></div></div>
+  <div id="draw" hidden><h2>Draw Tools</h2><div id="shapes" role="radiogroup" aria-label="What to draw"></div></div>
+  <div id="acts"></div>
+</header>
+<main id="stage">
+  <canvas id="cv" aria-label="The page. Drag nodes to pose a figure."></canvas>
+  <nav id="words" aria-label="Tool sections"><span id="links"></span><span class="sp"></span><span id="clock"></span><b id="title"></b><span id="saved" role="status"></span><claude-share></claude-share></nav>
+  <div id="crumb" hidden><button type="button" class="bt" id="b-leave">Back to the project</button><b id="crumbn"></b></div>
+  <p id="hint" hidden></p>
+  <div id="quick"><div id="qr" role="toolbar" aria-label="Quick Tools"></div><div id="qb"></div><div id="qz"></div></div>
+  <section class="fl" id="lib" aria-label="Library" hidden><button type="button" class="x" data-x="lib" aria-label="Close the library">X</button><div id="tabs" role="tablist"></div><div id="left" role="tabpanel"></div></section>
+  <section class="fl" id="vo" aria-label="View options" hidden><button type="button" class="x" data-x="vo" aria-label="Close view options">X</button><div id="vob"></div></section>
+  <section class="fl mv" id="mini" aria-label="Mini preview" hidden><button type="button" class="x" data-x="mini" aria-label="Close the mini preview">X</button><div id="minib"><canvas id="minic"></canvas><button type="button" id="minil" aria-label="Lock in place" title="Lock in place"></button></div><div class="pm"><button type="button" class="pmb" data-mini="-1" aria-label="Smaller">-</button><button type="button" class="pmb" data-mini="1" aria-label="Bigger">+</button></div><button type="button" class="bt ckb" id="minin" aria-pressed="false"><i></i><span></span></button></section>
+  <section class="fl mv" id="nudge" aria-label="Nudge" hidden><button type="button" class="x" data-x="nudge" aria-label="Close the nudge arrows">X</button><div class="pad"></div><p id="nudgen"></p><div class="pm"><button type="button" class="pmb" data-nudge="-1" aria-label="Smaller steps">-</button><button type="button" class="pmb" data-nudge="1" aria-label="Bigger steps">+</button></div></section>
+  <section class="fl" id="tip" aria-label="Start here" hidden><button type="button" class="x" id="tip-x" aria-label="Close">X</button><p><b>Try it.</b> Press Space to play this sample. Then click a figure and drag any small circle to pose it.</p><button type="button" class="bt" id="tip-new">Start my own</button></section>
+</main>
+<div id="pop" role="menu" hidden></div>
+<div id="toast" role="status" hidden></div>
+<input type="file" id="file" multiple hidden>
+<script src="lib/mp4-muxer.js"></script>
+<script src="lib/webm-muxer.js"></script>
+<script src="js/icons.js"></script>
+<script src="js/model.js"></script>
+<script src="js/draw.js"></script>
+<script src="js/library.js"></script>
+<script src="js/fx.js"></script>
+<script src="js/stage.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/io.js"></script>
+<script src="js/sticknodes.js"></script>
+<script src="js/main.js"></script>
+<script src="js/effects.js"></script>
+<script src="js/sounds.js"></script>
+</body>
+</html>

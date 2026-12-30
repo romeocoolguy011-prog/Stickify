@@ -1,0 +1,5 @@
+/build/
+/windows/build/bin/
+/windows/frontend/dist/
+/windows/frontend/wailsjs/
+/windows/try-*

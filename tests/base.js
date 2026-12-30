@@ -1,0 +1,8 @@
+const { chromium } = require('playwright'); const http = require('http'), fs = require('fs'), path = require('path');
+const root = path.join(__dirname, '..', 'app'), T = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css' };
+exports.go = async (fn, o = {}) => {
+  const srv = http.createServer((q, r) => { const f = path.join(root, q.url === '/' ? 'index.html' : q.url.split('?')[0]); if (!fs.existsSync(f)) { r.writeHead(404); return r.end(); } r.writeHead(200, { 'content-type': T[path.extname(f)] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(0); const port = srv.address().port;
+  const b = await chromium.launch({ ignoreDefaultArgs: ['--hide-scrollbars'] }); const c = await b.newContext({ viewport: { width: o.w || 1440, height: o.h || 900 }, colorScheme: o.light ? 'light' : 'dark', acceptDownloads: true, hasTouch: !!o.touch }); const p = await c.newPage(); p.setDefaultTimeout(6000); const errs = []; p.on('pageerror', e => errs.push('PAGEERR ' + e.message + '\n' + (e.stack || '').split('\n').slice(1, 4).join('\n'))); p.on('console', m => { if (m.type() === 'error' && !/net::|Failed to load/.test(m.text())) errs.push('CONSOLE ' + m.text()); });
+  if (o.init) await p.addInitScript(o.init); await p.goto(`http://localhost:${port}/`); await p.waitForSelector('body.ready', { timeout: 20000 }).catch(() => errs.push('NOT READY')); await p.waitForTimeout(400);
+  try { await fn(p, c, port); } catch (e) { errs.push('TEST ' + e.message.slice(0, 600)); } await b.close(); srv.close(); console.log(errs.length ? errs.join('\n') : 'no page errors');
+};

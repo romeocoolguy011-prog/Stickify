@@ -1,0 +1,145 @@
+Stickify: credits
+
+SOUNDS
+  Real recordings and free game sounds. All were shortened, evened out in loudness and saved again for Stickify.
+
+  1. Conquest, https://github.com/hoffspot/conquest (Apache License 2.0, copy in lib/apache-2.0.txt).
+     Its recordings come from these makers:
+    3bagbrew: horse.mp3 (CC0). https://freesound.org/people/3bagbrew/sounds/59569/
+    AlanCat: RockFall1b.wav (CC0). https://freesound.org/people/AlanCat/sounds/381645/
+    AlanCat: rockfall2a.wav (CC0). https://freesound.org/people/AlanCat/sounds/389303/
+    ale-batec: Male Fight Grunts (CC0). https://freesound.org/people/ale-batec/sounds/511023/
+    artisticdude: Zombies Sound Pack (zombie-6) (CC0). https://opengameart.org/content/zombies-sound-pack
+    Ben Jaszczak & Brian Nelson (Still North Media): Seax Spear Blade on Haft (CC0). https://opengameart.org/content/medieval-sound-effects-weapon-impacts
+    Ben Jaszczak & Brian Nelson (Still North Media): Seax Sheath Fast (CC0). https://opengameart.org/content/medieval-sound-effects-weapon-textures
+    Ben Jaszczak & Brian Nelson (Still North Media): English Longbow Draw (CC0). https://opengameart.org/content/medieval-sound-effects-weapon-textures
+    Ben Jaszczak & Brian Nelson (Still North Media): English Longbow Shoot (CC0). https://opengameart.org/content/medieval-sound-effects-weapon-textures
+    betchkal: Cooper Creek 20160313_014852 solitary wolf howl very clear.wav (CC0). https://freesound.org/people/betchkal/sounds/500646/
+    DaniloSFX: Thunder Clap (CC0). https://freesound.org/people/DaniloSFX/sounds/672776/
+    Darsycho: Monster snarls (monster-snarls) (CC0). https://opengameart.org/content/monster-snarls
+    Denis Chapon: big wooden door open close.wav (CC0). https://freesound.org/people/Denis Chapon/sounds/191814/
+    elynch0901: Male Grunting In Pain (CC0). https://freesound.org/people/elynch0901/sounds/464486/
+    eveninx: Wooden staff hitting hand (CC0). https://freesound.org/people/eveninx/sounds/434979/
+    felix.blume: Wind singing in the mountain, some night cricket in background (CC0). https://freesound.org/people/felix.blume/sounds/165526/
+    florianreichelt: Sound of someone sharping his metal knife on a grindstone (CC0). https://freesound.org/people/florianreichelt/sounds/423443/
+    follytowers: high-voltage-discharge-1.wav (CC0). https://freesound.org/people/follytowers/sounds/415960/
+    geoneo0: Four_Voices_Whispering_6.wav (CC0). https://freesound.org/people/geoneo0/sounds/193812/
+    Halgrimm: human grunts 3 (CC0). https://freesound.org/people/Halgrimm/sounds/218895/
+    hnhnh: fire-whoosh.wav (CC0). https://freesound.org/people/hnhnh/sounds/244926/
+    hollandm: Singing Bowl, long without reverb (CC0). https://freesound.org/people/hollandm/sounds/573805/
+    jmbphilmes: Rain light 2 (rural) (CC0). https://freesound.org/people/jmbphilmes/sounds/200273/
+    jmdh: Body falling to floor.wav (CC0). https://freesound.org/people/jmdh/sounds/181177/
+    JoeDinesSound: ARROW_TARGET_IMPACT_SINGLE_ARCHERY_04.wav (CC0). https://freesound.org/people/JoeDinesSound/sounds/534943/
+    joseph.larralde: wind_gust.aif (CC0). https://freesound.org/people/joseph.larralde/sounds/352421/
+    kev_durr: Electric Sparks.wav (CC0). https://freesound.org/people/kev_durr/sounds/396470/
+    Kinoton: Face Punch, Body Impact, 4x (CC0). https://freesound.org/people/Kinoton/sounds/503277/
+    Kinoton: Power Kick, Body Impact, 7x (CC0). https://freesound.org/people/Kinoton/sounds/586841/
+    Kodack: Male Aggressive Growls (CC0). https://freesound.org/people/Kodack/sounds/257358/
+    kyles: fire small campfire crackling short +air tone.flac (CC0). https://freesound.org/people/kyles/sounds/637523/
+    Lashim: Quick running breathing and panting.wav (CC0). https://freesound.org/people/Lashim/sounds/609482/
+    lentikula: Basic Spell Impacts [Free/CC0] (CC0). https://lentikula.itch.io/freecc0-basic-spell-impacts-sfx
+    Nightflame: Swinging staff whoosh (strong) 01.wav (CC0). https://freesound.org/people/Nightflame/sounds/422506/
+    Nightflame: Swinging staff whoosh (strong) 04.wav (CC0). https://freesound.org/people/Nightflame/sounds/422513/
+    Nox_Sound: Foley_Whoosh_Clothes.wav (CC0). https://freesound.org/people/Nox_Sound/sounds/495390/
+    Nox_Sound: Foley_Rocks_Stones_Impacts_Mono.wav (CC0). https://freesound.org/people/Nox_Sound/sounds/567701/
+    Nox_Sound: Ambiance_Fire_Bushes_Loop_Stereo.wav (CC0). https://freesound.org/people/Nox_Sound/sounds/564621/
+    Nox_Sound: Footsteps_Mountain_Boots_Gravel_Mono.wav (CC0). https://freesound.org/s/556002/
+    Nox_Sound: Footsteps_Leaves_Stereo.wav (CC0). https://freesound.org/s/496420/
+    Nox_Sound: Footsteps_Mountain_Boots_Mud_Mono.wav (CC0). https://freesound.org/s/548384/
+    Nox_Sound: Footsteps_Walk.wav (CC0). https://freesound.org/s/490951/
+    Nox_Sound: Foley_Cloth_Movement_Jacket_96khz.wav (CC0). https://freesound.org/people/Nox_Sound/sounds/555307/
+    Nox_Sound: Ambiance_Bell_Church_x2_Stereo.wav (CC0). https://freesound.org/people/Nox_Sound/sounds/563885/
+    pauliuw: Monster or beast sounds (Demon Growl) (CC0). https://opengameart.org/content/monster-or-beast-sounds
+    qubodup: Wet Towel on Body Slap/Hit (Source Material) (CC0). https://freesound.org/people/qubodup/sounds/74476/
+    rabban625: ShovelSizzle8_mod.MP3 (CC0). https://freesound.org/people/rabban625/sounds/436470/
+    richwise: Distant Thunder (CC0). https://freesound.org/people/richwise/sounds/361401/
+    rubberduck: 50 CC0 Sci-Fi SFX (explosion_01) (CC0). https://opengameart.org/content/50-cc0-sci-fi-sfx
+    rubberduck: 80 CC0 creture SFX #2 (stomp_01) (CC0). https://opengameart.org/content/80-cc0-creture-sfx-2
+    rubberduck9999: slime - squishing sounds (CC0). https://freesound.org/people/rubberduck9999/sounds/680447/
+    rucisko: bubbling hot pot 01 (CC0). https://freesound.org/people/rucisko/sounds/343744/
+    Setuniman: crows (in cherry tree) (CC0). https://freesound.org/people/Setuniman/sounds/528871/
+    SnowFightStudios: Goblin_Various Laughs and Giggles.mp3 (CC0). https://freesound.org/people/SnowFightStudios/sounds/643664/
+    spookymodem: Falling Bones.wav (CC0). https://freesound.org/people/spookymodem/sounds/202091/
+    TheLittleCrow: Magic Fire Spell Movement (CC0). https://freesound.org/people/TheLittleCrow/sounds/761330/
+    timbreknight: Ice cracking (CC0). https://freesound.org/people/timbreknight/sounds/342546/
+    tonsil5: Grunt2 - Death Pain.wav (CC0). https://freesound.org/people/tonsil5/sounds/416838/
+    Vehicle (Jan Schupke): Jan Schupke ('Vehicle'), 'Fantasy Accessory SFX Library' (CC0). https://opengameart.org/content/fantasy-accessory-sfx-library
+    Versilian Studios (Sam Gossner): Idiophones/Struck Idiophones/Anvil/Anvil_Hit1_v3_rr1_Mid.wav (CC0). https://github.com/sgossner/VCSL/tree/master/Idiophones/Struck%20Idiophones/Anvil
+    Versilian Studios (Sam Gossner): Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D4_v2_RR1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios (Sam Gossner): Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_F#4_v2_RR1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios (Sam Gossner): Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_G#4_v2_RR1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios (Sam Gossner): Chordophones/Composite Chordophones/Folk Harp/EWHarp_Normal_D5_v2_RR1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios (Sam Gossner): Idiophones/Struck Idiophones/Hand Chimes/sus_D5_r01_main.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios (Sam Gossner): Idiophones/Struck Idiophones/Hand Bells, Nepalese/HB_1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_desc1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Suspended Cymbal 2/susCymb2_cresc_2.5s2.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_17.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_asc1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Triangles/Triangle1_Roll_rr1_Mid.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_fastAsc1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Glockenspiel/glock_soft_C7_03.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Brake Drum/BrakeDrum2_Bowed_rr1_Mid.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Gong 1/gong_scrape_mf.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_cresc_1.5s.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_20.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Brake Drum/BrakeDrum1_Bowed_rr2_Mid.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Suspended Cymbal 1/susCymb1_bow_7.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Friction Idiophones/Wine Glasses/Sustains/Slow/glass4_D5_Slow_2_Main.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Hand Chimes/sus_E5_r01_main.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Flexatone/flexatone1.wav (CC0). https://github.com/sgossner/VCSL
+    Versilian Studios LLC (Versilian Community Sample Library, VCSL): Idiophones/Struck Idiophones/Mark Trees/Legacy/windchimes_random.wav (CC0). https://github.com/sgossner/VCSL
+    VMan533: 4. waves, close recording, beach, portugal.WAV (CC0). https://freesound.org/people/VMan533/sounds/575902/
+    Vrymaa: Hits & Fight - Punching (CC0). https://freesound.org/people/Vrymaa/sounds/753427/
+    Vrymaa: Run & Fall - Wooden surface (CC0). https://freesound.org/people/Vrymaa/sounds/810885/
+    Vrymaa: Hits & Fight - Dodge (CC0). https://freesound.org/people/Vrymaa/sounds/753428/
+    Wigglesworth: A body falling to the ground, with leaf crush (CC0). https://freesound.org/people/Wigglesworth/sounds/853591/
+    wubitog: Steam/hiss (CC0). https://freesound.org/people/wubitog/sounds/234782/
+     The magic and power sounds are blends made for Conquest from recordings like these.
+
+  2. sidekick-sounds, https://github.com/blkpanfa/sidekick-sounds (CC0):
+     The Free Firearm Sound Library by Ben Jaszczak, Brian Nelson, Kevin Heras and Matthew Nanney
+     Medieval Sound Effects by Ben Jaszczak and Brian Nelson, Still North Media
+
+  3. Paid in Full, https://github.com/RayanUpadhyay/paidinfull (its recorded sounds are CC0, from OpenGameArt):
+     qubodup, artisticdude, springyspringo, rubberduck, bart, thimras
+
+  4. free-sfx-library, https://github.com/Robj1925/free-sfx-library (CC0, public domain or Unlicense):
+     Kenney (kenney.nl), rubberduck, Warfork, Maximilian Feix (plinkfx), The Motion Monkey, Wyzowl (sfx-kit), Soundza (soundkit)
+
+  "Drum roll" and "Beat" were made for Stickify.
+
+EFFECT PICTURES (CC0)
+  Kenney (kenney.nl): Particle Pack
+
+READING STICK NODES FILES
+  The reader in js/sticknodes.js is written for Stickify. What it knows about the format comes from
+    sticknodes-rs, https://github.com/vinceTheProgrammer/sticknodes-rs
+    the Nodes lab decoder in StykAnimate, https://github.com/filippocalippo/StykAnimate-App
+  Both are under the MIT License:
+
+  Copyright (c) 2025 vinceTheProgrammer
+  Copyright (c) 2026 Nodes lab contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+OTHER PARTS
+  mp4-muxer and webm-muxer by Vanilagy (MIT). Their licences are in lib/.
+  Icons: Lucide (ISC).
+
+Stickify is an independent project. It is not connected to Stick Nodes, Pivot or their makers.

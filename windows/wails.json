@@ -1,0 +1,7 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "Stickify",
+  "outputfilename": "Stickify",
+  "frontend:dir": "frontend",
+  "info": { "companyName": "Stickify", "productName": "Stickify", "productVersion": "2.4.0", "copyright": "See About Stickify in the app for credits", "comments": "Stick figure animator" }
+}

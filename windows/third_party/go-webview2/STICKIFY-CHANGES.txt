@@ -1,0 +1,4 @@
+This is github.com/wailsapp/go-webview2 v1.0.22 (MIT, see LICENSE) with one change in pkg/edge/chromium.go:
+once the page has loaded, an error from WebView2 is written down and the program goes on.
+The original ends the whole program, for example when Windows will not give the page the
+keyboard back after a file box was cancelled.
